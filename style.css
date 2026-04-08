@@ -1,0 +1,52 @@
+h1
+{
+    color: crimson;
+    font-size: 125px;
+    font-weight: bolder;
+    text-align: center;
+    justify-content: center;
+}
+.Quote 
+{
+    color: black;
+    font-weight: bolder;
+    font-size: 40px;
+    text-align: center;
+    font-style: italic;
+}
+.Author
+{
+    color: red;
+    font-size: 25px;
+    text-align: right;
+    font-style: italic;
+    margin-right: 30%;
+}
+body 
+{
+    background: linear-gradient(270deg, rgb(255, 144, 163), rgb(48, 172, 255));
+    background-size: 400% 400%;
+    animation: rainbowBG 10s ease infinite;
+}
+@keyframes rainbowBG 
+{
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+.Student
+{
+    color: red;
+    font-size: 25px;
+    text-align: left;
+    font-style: italic;
+    opacity: 80%;
+    margin-right: 30%;
+    mix-blend-mode: darken;
+}
